@@ -1,5 +1,5 @@
 {
-  "_v": 27,
+  "_v": 28,
   "id": "gdansk-2026",
   "title": "Gdańsk 2026",
   "emoji": "🇵🇱",
@@ -236,6 +236,20 @@
         },
         {
           "id": "2.3",
+          "time": "12:05",
+          "dur": "40 min",
+          "name": "🏰 Torre de Santa María — la ciudad desde arriba",
+          "lat": 54.3498079,
+          "lng": 18.6530094,
+          "desc": "Subida de día, con el cielo gris pero las nubes ya por encima de la torre. 400 y pico escalones, 20 zł; según la web de la basílica abre todos los días de 10:00 a 18:00.",
+          "tags": [
+            "mirador",
+            "obligatorio"
+          ],
+          "mapsQuery": "Bazylika Mariacka, Gdańsk"
+        },
+        {
+          "id": "2.4",
           "time": "12:50",
           "dur": "1h 30min",
           "name": "⛵ Galeón por el Motława hasta Westerplatte (13:00)",
@@ -251,7 +265,7 @@
           "mapsQuery": "Gdański Bowke, Długie Pobrzeże 11, Gdańsk"
         },
         {
-          "id": "2.4",
+          "id": "2.5",
           "time": "14:35",
           "dur": "40 min",
           "name": "🥟 Pierogarnia Mandu — pierogi",
@@ -264,7 +278,7 @@
           "mapsQuery": "Pierogarnia Mandu, Elżbietańska 4/8, Gdańsk"
         },
         {
-          "id": "2.5",
+          "id": "2.6",
           "time": "15:35",
           "dur": "1h 15min",
           "name": "⭐ Museo de la Segunda Guerra Mundial",
@@ -279,7 +293,7 @@
           "mapsQuery": "Muzeum II Wojny Światowej, Gdańsk"
         },
         {
-          "id": "2.6",
+          "id": "2.7",
           "time": "17:05",
           "dur": "30 min",
           "name": "☕ 1505 kawiarnia — merienda (opcional)",
@@ -292,7 +306,7 @@
           "mapsQuery": "1505 kawiarnia, Złotników 7, Gdańsk"
         },
         {
-          "id": "2.7",
+          "id": "2.8",
           "time": "18:00",
           "dur": "20 min",
           "name": "🎶 Cantos de Adviento desde la torre de Santa Catalina (18:00)",
@@ -307,7 +321,7 @@
           "mapsQuery": "Kościół św. Katarzyny, Gdańsk"
         },
         {
-          "id": "2.8",
+          "id": "2.9",
           "time": "18:22",
           "dur": "5 min",
           "name": "Gran Molino (Wielki Młyn) + Santa Catalina + calle Pańska",
@@ -320,7 +334,7 @@
           "mapsQuery": "Wielki Młyn, Gdańsk"
         },
         {
-          "id": "2.9",
+          "id": "2.10",
           "time": "18:29",
           "dur": "2 min",
           "name": "Puente del Pan (Most Chlebowy) — «Bread Bridge»",
@@ -333,7 +347,7 @@
           "mapsQuery": "Most Chlebowy, Gdańsk"
         },
         {
-          "id": "2.10",
+          "id": "2.11",
           "time": "18:32",
           "dur": "3 min",
           "name": "Ayuntamiento Antiguo (Ratusz Staromiejski)",
@@ -346,7 +360,7 @@
           "mapsQuery": "Ratusz Staromiejski, Korzenna 33/35, Gdańsk"
         },
         {
-          "id": "2.11",
+          "id": "2.12",
           "time": "18:45",
           "dur": "25 min",
           "name": "🎄 Segunda vuelta al mercadillo: Tkacka, Garbary y Długa",
@@ -361,7 +375,7 @@
           "mapsQuery": "Tkacka, Gdańsk"
         },
         {
-          "id": "2.12",
+          "id": "2.13",
           "time": "19:20",
           "dur": "7 min",
           "name": "✨ Calle Mariacka de noche",
@@ -375,7 +389,7 @@
           "mapsQuery": "Mariacka, Gdańsk"
         },
         {
-          "id": "2.13",
+          "id": "2.14",
           "time": "19:30",
           "dur": "1h",
           "name": "🍕 OSTRO — pizza napolitana",
@@ -388,7 +402,7 @@
           "mapsQuery": "Ostro Pizza Napoletana, Gdańsk"
         },
         {
-          "id": "2.14",
+          "id": "2.15",
           "time": "20:32",
           "dur": "15 min",
           "name": "🥃 Goldwasser — el licor de Gdańsk",
@@ -399,7 +413,7 @@
           "mapsQuery": "Goldwasser, Długie Pobrzeże 22, Gdańsk"
         },
         {
-          "id": "2.15",
+          "id": "2.16",
           "time": "21:00",
           "dur": "20 min",
           "name": "✨ Neón «Gdańsk» en la isla de Ołowianka",
@@ -418,7 +432,7 @@
       "id": 3,
       "tab": "Día 3 · Dom 29",
       "title": "Uphagen, Ayuntamiento, último mercadillo y comida a cubierto ✈️",
-      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → la torre de Santa María con sol a las 10:00 y comida en Hala Targowa antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:00 · Vuelo FR7070 16:05 · Domingo sin comercio",
+      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → Góra Gradowa con sol antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:00 · Vuelo FR7070 16:05 · Domingo sin comercio",
       "places": [
         {
           "id": "3.1",
@@ -446,21 +460,7 @@
         },
         {
           "id": "3.3",
-          "time": "10:07",
-          "dur": "33 min",
-          "name": "🏰 Torre de Santa María — la ciudad con sol desde arriba",
-          "lat": 54.3498079,
-          "lng": 18.6530094,
-          "desc": "La torre, con el sol que dan todos los modelos para el domingo por la mañana: 30–50 km de visibilidad. Abre todos los días de 10:00 a 18:00 según la web de la basílica; 400 y pico escalones, 20 zł. Dan rachas de 35–50 km/h: arriba hará mucho frío, y con mal tiempo la cierran. Desde Cafe Luis ~11 min; de aquí a Uphagen ~5 min.",
-          "tags": [
-            "mirador",
-            "obligatorio"
-          ],
-          "mapsQuery": "Bazylika Mariacka, Gdańsk"
-        },
-        {
-          "id": "3.4",
-          "time": "10:50",
+          "time": "10:15",
           "dur": "45 min",
           "name": "⭐ Casa de Uphagen (Dom Uphagena)",
           "lat": 54.349219,
@@ -473,9 +473,9 @@
           "mapsQuery": "Dom Uphagena, Gdańsk"
         },
         {
-          "id": "3.5",
-          "time": "11:40",
-          "dur": "35 min",
+          "id": "3.4",
+          "time": "11:05",
+          "dur": "45 min",
           "name": "🏛️ Ayuntamiento por dentro (Ratusz Głównego Miasta)",
           "lat": 54.3488947,
           "lng": 18.6526425,
@@ -484,8 +484,8 @@
           "mapsQuery": "Ratusz Głównego Miasta, Gdańsk"
         },
         {
-          "id": "3.6",
-          "time": "12:25",
+          "id": "3.5",
+          "time": "12:00",
           "dur": "15 min",
           "name": "🎄 Última vuelta al mercadillo: dulces para llevar",
           "lat": 54.3481523,
@@ -499,14 +499,27 @@
           "mapsQuery": "Wojciecha Bogusławskiego, Gdańsk"
         },
         {
-          "id": "3.7",
-          "time": "12:55",
+          "id": "3.6",
+          "time": "12:30",
           "dur": "40 min",
           "name": "🍽️ Hala Targowa Enjoy — comida a cubierto",
           "lat": 54.3527484,
           "lng": 18.6518247,
-          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:35.",
+          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:10 hacia Góra Gradowa.",
           "mapsQuery": "Hala Targowa Enjoy, Gdańsk"
+        },
+        {
+          "id": "3.7",
+          "time": "13:27",
+          "dur": "15 min",
+          "name": "🌅 Góra Gradowa — mirador sobre la ciudad",
+          "lat": 54.357641,
+          "lng": 18.6402587,
+          "desc": "La colina con el fuerte justo encima de la estación: vista de toda la ciudad y, con el sol que dan meteoblue y los demás modelos para el domingo, de la bahía. Desde la Hala ~17 min cuesta arriba y de aquí a la estación ~7 min cuesta abajo. Arriba sopla, con rachas de 35–55 km/h: abrigaos. Si vais justos, id directos a la estación.",
+          "tags": [
+            "mirador"
+          ],
+          "mapsQuery": "Góra Gradowa, Gdańsk"
         },
         {
           "id": "3.8",
@@ -932,15 +945,6 @@
       "desc": "Grúa de los astilleros con plataforma mirador a ~30 m, junto a Ulica Elektryków (4,6 con 820 reseñas en Google). Subida por escaleras abiertas, en grupos de hasta 15, mayores de 15 años.",
       "reason": "No he podido confirmar que abra esos días: Google da sáb–dom 10:00–18:30, pero una guía dice que solo abre en primavera y verano, las subidas se venden por tandas en Evenea y el horario depende del tiempo. El domingo da viento de 20–35 km/h. Si el sábado pasáis cerca y veis la taquilla abierta, adelante.",
       "mapsQuery": "Crane M3, Gdańsk"
-    },
-    {
-      "id": "d.14",
-      "name": "Góra Gradowa — mirador",
-      "lat": 54.357641,
-      "lng": 18.6402587,
-      "desc": "La colina con el fuerte justo encima de la estación: vista de toda la ciudad y, con el sol que dan todos los modelos para el domingo, de la bahía: es la única vista con el cielo despejado del viaje. Arriba sopla, con rachas de 35–50 km/h: abrigaos. Desde la Hala ~17 min cuesta arriba y de aquí a la estación ~6 min cuesta abajo. Arriba está el Hevelianum, un centro de ciencia en el fuerte (domingo 10:00–18:00 según su web; 4,5 con 1.985 reseñas en Google). Si vais justos de hora, id directos a la estación.",
-      "reason": "El domingo ya no cabe: la torre de Santa María pasa a la mañana, con sol, y la comida en Mandu llega justo a las maletas. Si la torre estuviera cerrada por el viento, es la alternativa: la colina está encima de la estación.",
-      "mapsQuery": "Góra Gradowa, Gdańsk"
     }
   ]
 }
