@@ -1,5 +1,5 @@
 {
-  "_v": 28,
+  "_v": 29,
   "id": "gdansk-2026",
   "title": "Gdańsk 2026",
   "emoji": "🇵🇱",
@@ -432,16 +432,16 @@
       "id": 3,
       "tab": "Día 3 · Dom 29",
       "title": "Uphagen, Ayuntamiento, último mercadillo y comida a cubierto ✈️",
-      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → Góra Gradowa con sol antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:00 · Vuelo FR7070 16:05 · Domingo sin comercio",
+      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → Góra Gradowa con sol antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:10 · Vuelo FR7070 16:05 · Domingo sin comercio",
       "places": [
         {
           "id": "3.1",
-          "time": "08:40",
+          "time": "09:55",
           "dur": "10 min",
           "name": "🧳 Taquillas de Gdańsk Główny — dejar maletas",
           "lat": 54.3564654,
           "lng": 18.6453558,
-          "desc": "Salid del piso a las 8:15 con las maletas y el check-out hecho: ~20–25 min a pie por las murallas, o Bolt 5 min: con -10 °C de sensación y viento a esa hora, mejor el Bolt. En Gdańsk Główny hay taquillas automáticas 24 h (web oficial de PKP); una guía da 18 zł la pequeña y 22 zł la grande por 24 h, con tarjeta o efectivo: mirad el precio en la máquina. Dos trolleys de cabina y dos mochilas caben en dos taquillas grandes, o una grande y una pequeña. Si están todas ocupadas, la consigna con personal de la estación abre todos los días 8:30–19:30 (tel. 606 990 490). Si al final el anfitrión os deja las maletas en el piso, saltaos esta tarjeta.",
+          "desc": "Salid del piso entre las 9:30 y las 10:00 con las maletas y el check-out hecho (el check-out es hasta las 11:00): Bolt de ~5 min, mejor que los 20–25 min a pie con -10 °C de sensación y viento. En Gdańsk Główny hay taquillas automáticas 24 h (web oficial de PKP); una guía da 18 zł la pequeña y 22 zł la grande por 24 h, con tarjeta o efectivo: mirad el precio en la máquina. Dos trolleys de cabina y dos mochilas caben en dos taquillas grandes, o una grande y una pequeña. Si están todas ocupadas, la consigna con personal de la estación abre todos los días 8:30–19:30 (tel. 606 990 490). Si al final el anfitrión os deja las maletas en el piso, saltaos esta tarjeta.",
           "tags": [
             "obligatorio"
           ],
@@ -450,7 +450,7 @@
         },
         {
           "id": "3.2",
-          "time": "09:05",
+          "time": "10:20",
           "dur": "50 min",
           "name": "☕ Cafe Luis — desayuno",
           "lat": 54.3546392,
@@ -460,22 +460,8 @@
         },
         {
           "id": "3.3",
-          "time": "10:15",
-          "dur": "45 min",
-          "name": "⭐ Casa de Uphagen (Dom Uphagena)",
-          "lat": 54.349219,
-          "lng": 18.6492622,
-          "desc": "Casa de un comerciante del siglo XVIII con sus interiores (Długa 12). Museo de Gdańsk: domingo 10:00–16:00 (cierra los martes), taquilla hasta 30 min antes del cierre, 26 zł.",
-          "tags": [
-            "obligatorio"
-          ],
-          "link": "https://muzeumgdansk.pl/en/oddzialy-muzeum/uphagen-house/",
-          "mapsQuery": "Dom Uphagena, Gdańsk"
-        },
-        {
-          "id": "3.4",
-          "time": "11:05",
-          "dur": "45 min",
+          "time": "11:25",
+          "dur": "40 min",
           "name": "🏛️ Ayuntamiento por dentro (Ratusz Głównego Miasta)",
           "lat": 54.3488947,
           "lng": 18.6526425,
@@ -484,9 +470,9 @@
           "mapsQuery": "Ratusz Głównego Miasta, Gdańsk"
         },
         {
-          "id": "3.5",
-          "time": "12:00",
-          "dur": "15 min",
+          "id": "3.4",
+          "time": "12:15",
+          "dur": "10 min",
           "name": "🎄 Última vuelta al mercadillo: dulces para llevar",
           "lat": 54.3481523,
           "lng": 18.6480323,
@@ -499,18 +485,18 @@
           "mapsQuery": "Wojciecha Bogusławskiego, Gdańsk"
         },
         {
-          "id": "3.6",
-          "time": "12:30",
-          "dur": "40 min",
+          "id": "3.5",
+          "time": "12:40",
+          "dur": "35 min",
           "name": "🍽️ Hala Targowa Enjoy — comida a cubierto",
           "lat": 54.3527484,
           "lng": 18.6518247,
-          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:10 hacia Góra Gradowa.",
+          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:15 hacia Góra Gradowa.",
           "mapsQuery": "Hala Targowa Enjoy, Gdańsk"
         },
         {
-          "id": "3.7",
-          "time": "13:27",
+          "id": "3.6",
+          "time": "13:32",
           "dur": "15 min",
           "name": "🌅 Góra Gradowa — mirador sobre la ciudad",
           "lat": 54.357641,
@@ -522,23 +508,23 @@
           "mapsQuery": "Góra Gradowa, Gdańsk"
         },
         {
-          "id": "3.8",
-          "time": "13:50",
-          "dur": "10 min",
+          "id": "3.7",
+          "time": "13:55",
+          "dur": "15 min",
           "name": "🧳 Gdańsk Główny — recoger maletas",
           "lat": 54.3564654,
           "lng": 18.6453558,
-          "desc": "Desde Góra Gradowa ~5–8 min cuesta abajo. Pedid el Bolt al aeropuerto desde la estación para las 14:00.",
+          "desc": "Desde Góra Gradowa ~7 min cuesta abajo. Recoged las maletas y pedid el Bolt al aeropuerto para las 14:10.",
           "mapsQuery": "Gdańsk Główny"
         },
         {
-          "id": "3.9",
-          "time": "14:25",
+          "id": "3.8",
+          "time": "14:35",
           "dur": "—",
           "name": "✈️ Aeropuerto de Gdańsk (GDN) — FR7070 16:05",
           "lat": 54.3762064,
           "lng": 18.4744551,
-          "desc": "Bolt o taxi desde Gdańsk Główny a las 14:00, ~25 min (50–90 zł según guías; mirad la app). Llegar sobre las 14:25 deja 1h40 antes del vuelo, de sobra con solo equipaje de mano y Prioridad.",
+          "desc": "Bolt o taxi desde Gdańsk Główny a las 14:10, ~25 min (50–90 zł según guías; mirad la app). Llegar sobre las 14:35 deja 1h30 antes del vuelo, de sobra con solo equipaje de mano y Prioridad.",
           "mapsQuery": "Port Lotniczy Gdańsk im. Lecha Wałęsy"
         }
       ]
@@ -574,7 +560,7 @@
       },
       {
         "label": "✈️ Vuelta (dom 29)",
-        "value": "FR7070 sale a las <strong>16:05</strong>. Bolt o taxi desde Gdańsk Główny (donde recogéis las maletas) a las 14:00, ~25 min."
+        "value": "FR7070 sale a las <strong>16:05</strong>. Bolt o taxi desde Gdańsk Główny (donde recogéis las maletas) a las 14:10, ~25 min."
       },
       {
         "label": "🪪 ¿Tarjeta turística de Gdańsk?",
@@ -945,6 +931,15 @@
       "desc": "Grúa de los astilleros con plataforma mirador a ~30 m, junto a Ulica Elektryków (4,6 con 820 reseñas en Google). Subida por escaleras abiertas, en grupos de hasta 15, mayores de 15 años.",
       "reason": "No he podido confirmar que abra esos días: Google da sáb–dom 10:00–18:30, pero una guía dice que solo abre en primavera y verano, las subidas se venden por tandas en Evenea y el horario depende del tiempo. El domingo da viento de 20–35 km/h. Si el sábado pasáis cerca y veis la taquilla abierta, adelante.",
       "mapsQuery": "Crane M3, Gdańsk"
+    },
+    {
+      "id": "d.15",
+      "name": "Casa de Uphagen (Dom Uphagena)",
+      "lat": 54.349219,
+      "lng": 18.6492622,
+      "desc": "Casa de un comerciante del siglo XVIII con sus interiores (Długa 12). Museo de Gdańsk: domingo 10:00–16:00 (cierra los martes), taquilla hasta 30 min antes del cierre, 26 zł.",
+      "reason": "El domingo salís del piso hacia las 9:45 y no cabe todo antes del Bolt de las 14:10: es lo menos importante del día.",
+      "mapsQuery": "Dom Uphagena, Gdańsk"
     }
   ]
 }
