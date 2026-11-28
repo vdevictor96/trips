@@ -1,5 +1,5 @@
 {
-  "_v": 29,
+  "_v": 30,
   "id": "gdansk-2026",
   "title": "Gdańsk 2026",
   "emoji": "🇵🇱",
@@ -432,7 +432,7 @@
       "id": 3,
       "tab": "Día 3 · Dom 29",
       "title": "Uphagen, Ayuntamiento, último mercadillo y comida a cubierto ✈️",
-      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → Góra Gradowa con sol antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:10 · Vuelo FR7070 16:05 · Domingo sin comercio",
+      "subtitle": "Domingo 29 nov · Previsión del 28 nov: sol por la mañana en todos los modelos, -5/-2 °C, con rachas de viento de 35–50 km/h → Góra Gradowa con sol antes de las maletas · Maletas en las taquillas de Gdańsk Główny · Bolt al aeropuerto a las 14:15 como tarde · Vuelo FR7070 16:05 · Domingo sin comercio",
       "places": [
         {
           "id": "3.1",
@@ -471,12 +471,22 @@
         },
         {
           "id": "3.4",
-          "time": "12:15",
-          "dur": "10 min",
+          "time": "12:10",
+          "dur": "20 min",
+          "name": "🛍️ Calle Mariacka — souvenirs de ámbar",
+          "lat": 54.3496313,
+          "lng": 18.6552801,
+          "desc": "La calle del ámbar, a ~5 min del Ayuntamiento: tiendas de ámbar y de recuerdos. Ojo: hoy es domingo sin comercio en Polonia y no sé cuáles abrirán. Si están cerradas, comprad los souvenirs en los puestos del mercadillo, que sí abre (12:00–20:00).",
+          "mapsQuery": "Mariacka, Gdańsk"
+        },
+        {
+          "id": "3.5",
+          "time": "12:40",
+          "dur": "15 min",
           "name": "🎄 Última vuelta al mercadillo: dulces para llevar",
           "lat": 54.3481523,
           "lng": 18.6480323,
-          "desc": "A 5 min del Ayuntamiento. El mercadillo abre a las 12:00 también en domingo: el Rincón del Tren Mágico en Bogusławskiego, el Rincón Teatral junto al Teatro Shakespeare y la Puerta de Adviento. Últimos dulces para llevar en los puestos (las tiendas están cerradas: domingo sin comercio). A mediodía meteoblue da sensación de -11 °C con viento: la comida, mejor a cubierto.",
+          "desc": "A 5 min del Ayuntamiento. El mercadillo abre a las 12:00 también en domingo: el Rincón del Tren Mágico en Bogusławskiego, el Rincón Teatral junto al Teatro Shakespeare y la Puerta de Adviento. Últimos dulces para llevar en los puestos (las tiendas están cerradas: domingo sin comercio). A mediodía meteoblue da sensación de -11 °C con viento: la comida, mejor a cubierto. Souvenirs y dulces para llevar en los puestos.",
           "tags": [
             "obligatorio",
             "gratis"
@@ -485,20 +495,20 @@
           "mapsQuery": "Wojciecha Bogusławskiego, Gdańsk"
         },
         {
-          "id": "3.5",
-          "time": "12:40",
-          "dur": "35 min",
+          "id": "3.6",
+          "time": "13:07",
+          "dur": "28 min",
           "name": "🍽️ Hala Targowa Enjoy — comida a cubierto",
           "lat": 54.3527484,
           "lng": 18.6518247,
-          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:15 hacia Góra Gradowa.",
+          "desc": "De tu lista. Zona de comida dentro del mercado cubierto (Plac Dominikański 1), junto a Santa Catalina; domingo 9:00–23:00 y 4,3 con 1.547 reseñas en Google. De postre o para el avión, pączki de Dobra Pączkarnia (de tu lista), en el mismo edificio: abre todos los días de 8:00 a 18:00 según Google. Desde el mercadillo ~11 min; de aquí a la estación ~11 min: salid a las 13:35: a Góra Gradowa si os da tiempo, o directos a la estación (~11 min).",
           "mapsQuery": "Hala Targowa Enjoy, Gdańsk"
         },
         {
-          "id": "3.6",
-          "time": "13:32",
-          "dur": "15 min",
-          "name": "🌅 Góra Gradowa — mirador sobre la ciudad",
+          "id": "3.7",
+          "time": "13:52",
+          "dur": "10 min",
+          "name": "🌅 Góra Gradowa — mirador sobre la ciudad (opcional)",
           "lat": 54.357641,
           "lng": 18.6402587,
           "desc": "La colina con el fuerte justo encima de la estación: vista de toda la ciudad y, con el sol que dan meteoblue y los demás modelos para el domingo, de la bahía. Desde la Hala ~17 min cuesta arriba y de aquí a la estación ~7 min cuesta abajo. Arriba sopla, con rachas de 35–55 km/h: abrigaos. Si vais justos, id directos a la estación.",
@@ -508,23 +518,23 @@
           "mapsQuery": "Góra Gradowa, Gdańsk"
         },
         {
-          "id": "3.7",
-          "time": "13:55",
-          "dur": "15 min",
+          "id": "3.8",
+          "time": "14:09",
+          "dur": "6 min",
           "name": "🧳 Gdańsk Główny — recoger maletas",
           "lat": 54.3564654,
           "lng": 18.6453558,
-          "desc": "Desde Góra Gradowa ~7 min cuesta abajo. Recoged las maletas y pedid el Bolt al aeropuerto para las 14:10.",
+          "desc": "Desde Góra Gradowa ~7 min cuesta abajo (o ~11 min directos desde Hala Targowa). Recoged las maletas y pedid el Bolt al aeropuerto para las 14:15 como tarde.",
           "mapsQuery": "Gdańsk Główny"
         },
         {
-          "id": "3.8",
-          "time": "14:35",
+          "id": "3.9",
+          "time": "14:40",
           "dur": "—",
           "name": "✈️ Aeropuerto de Gdańsk (GDN) — FR7070 16:05",
           "lat": 54.3762064,
           "lng": 18.4744551,
-          "desc": "Bolt o taxi desde Gdańsk Główny a las 14:10, ~25 min (50–90 zł según guías; mirad la app). Llegar sobre las 14:35 deja 1h30 antes del vuelo, de sobra con solo equipaje de mano y Prioridad.",
+          "desc": "Bolt o taxi desde Gdańsk Główny a las 14:15 como tarde, ~25 min (50–90 zł según guías; mirad la app). Llegar sobre las 14:40 deja 1h25 antes del vuelo, suficiente con solo equipaje de mano y Prioridad.",
           "mapsQuery": "Port Lotniczy Gdańsk im. Lecha Wałęsy"
         }
       ]
@@ -560,7 +570,7 @@
       },
       {
         "label": "✈️ Vuelta (dom 29)",
-        "value": "FR7070 sale a las <strong>16:05</strong>. Bolt o taxi desde Gdańsk Główny (donde recogéis las maletas) a las 14:10, ~25 min."
+        "value": "FR7070 sale a las <strong>16:05</strong>. Bolt o taxi desde Gdańsk Główny (donde recogéis las maletas) a las 14:15 como tarde, ~25 min."
       },
       {
         "label": "🪪 ¿Tarjeta turística de Gdańsk?",
